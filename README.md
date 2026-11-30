@@ -4,4 +4,12 @@ BMW ConnectedDrive · Video & TV · social films. Graphics direction for client 
 
 Live page: https://serviceplanme.github.io/BMWCD/
 
-Serviceplan Middle East · 27 November 2026
+```
+index.html
+assets/
+  fonts/   BMW Type Next, BMW Type Global Pro (subset, woff2)
+  video/   540p review previews of the four films
+  img/     BMW roundel
+```
+
+Serviceplan Middle East
